@@ -249,6 +249,9 @@ textarea {
 .center-container {
     text-align: center;
 }
-
+.main__container {
+    text-align: center;
+    width: 100%;
+}
 
    
