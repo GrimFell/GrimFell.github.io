@@ -17,7 +17,7 @@ body {
 /* NAVIGATION */
 
 .navbar {
-    background-color: #151515;
+    background-color: #1d1d1d;
     padding: 20px;
     border-bottom: 1px solid #252525;
 }
@@ -146,5 +146,326 @@ body {
 
 }
 
+
+/* =========================
+   PROJECTS PAGE
+========================= */
+
+
+/* PROJECTS HEADER */
+
+.projects-header {
+    text-align: center;
+    padding: 70px 20px 40px;
+}
+
+.projects-header h1 {
+    color: #00ff99;
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.projects-header p {
+    color: #a0a0a0;
+    font-size: 16px;
+}
+
+
+/* PROJECT GRID */
+
+.projects-container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 25px;
+}
+
+
+/* PROJECT CARD */
+
+.project-card {
+    background-color: #191919;
+
+    border: 1px solid #292929;
+    border-radius: 8px;
+
+    padding: 30px;
+
+    transition: 0.3s;
+}
+
+
+/* CARD HOVER EFFECT */
+
+.project-card:hover {
+    border-color: #00ff99;
+    transform: translateY(5px);
+}
+
+
+/* PROJECT INFORMATION */
+
+.project-category {
+    color: #00ff99;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+
+.project-info h2 {
+    color: white;
+    margin: 15px 0;
+}
+
+
+.project-info p {
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+
+/* TECHNOLOGIES */
+
+.project-tech {
+    color: #777777;
+    font-size: 13px;
+}
+
+
+/* PROJECT LINK */
+
+.project-info a {
+    display: inline-block;
+
+    color: #00ff99;
+    text-decoration: none;
+
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.project-info a:hover {
+    color: white;
+}
+
+
+/* MOBILE LAYOUT */
+
+@media (max-width: 700px) {
+
+    .projects-container {
+        grid-template-columns: 1fr;
+    }
+
+}
+/* =========================
+   INDIVIDUAL PROJECT PAGE
+========================= */
+
+
+/* PROJECT HEADER */
+
+.project-page-header {
+
+    max-width: 900px;
+    margin: auto;
+
+    padding: 70px 20px 40px;
+
+    text-align: center;
+
+}
+
+.project-page-header h1 {
+
+    color: white;
+    font-size: 45px;
+
+    margin: 15px 0;
+
+}
+
+.project-page-header p {
+
+    line-height: 1.7;
+    margin-bottom: 20px;
+
+}
+
+
+/* PROJECT STATUS */
+
+.project-status {
+
+    display: inline-block;
+
+    color: #00ff99;
+    border: 1px solid #00ff99;
+
+    padding: 7px 14px;
+
+    border-radius: 20px;
+
+    font-size: 12px;
+    letter-spacing: 1px;
+
+}
+
+
+/* PROJECT IMAGE */
+
+.project-banner {
+
+    max-width: 1000px;
+    margin: auto;
+
+    padding: 20px;
+
+}
+
+.project-banner img {
+
+    width: 100%;
+
+    max-height: 500px;
+    object-fit: cover;
+
+    border-radius: 8px;
+    border: 1px solid #292929;
+
+}
+
+
+/* PROJECT CONTENT */
+
+.project-page-container {
+
+    max-width: 850px;
+    margin: auto;
+
+    padding: 20px;
+
+}
+
+
+.project-section {
+
+    padding: 30px 0;
+
+    border-bottom: 1px solid #292929;
+
+}
+
+
+.project-section h2 {
+
+    color: #00ff99;
+
+    font-size: 22px;
+
+    margin-bottom: 20px;
+
+}
+
+
+.project-section p {
+
+    line-height: 1.8;
+
+}
+
+
+/* TECHNOLOGY LIST */
+
+.tech-list {
+
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 12px;
+
+    list-style: none;
+
+}
+
+
+.tech-list li {
+
+    background-color: #202020;
+
+    padding: 10px 15px;
+
+    border-radius: 5px;
+
+    font-size: 14px;
+
+}
+
+
+/* PROGRESS LIST */
+
+.progress-list {
+
+    padding-left: 20px;
+
+    line-height: 2;
+
+}
+
+
+/* PROJECT LINKS */
+
+.project-link {
+
+    color: #00ff99;
+    text-decoration: none;
+
+}
+
+.project-link:hover {
+
+    color: white;
+
+}
+
+
+/* BACK BUTTON */
+
+.back-link {
+
+    display: inline-block;
+
+    margin: 35px 0;
+
+    color: #00ff99;
+    text-decoration: none;
+
+}
+
+.back-link:hover {
+
+    color: white;
+
+}
+
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+
+    .project-page-header h1 {
+        font-size: 34px;
+    }
+
+    .project-page-container {
+        padding: 20px;
+    }
+
+}
 
    
